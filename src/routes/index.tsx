@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { SiteFooter } from "@/components/SiteFooter";
 import heroPhoto from "@/assets/puppy-hero.jpg";
 import shihTzuPhoto from "@/assets/puppy-shih-tzu.jpg";
-import { breeds, getCallHref, getWhatsAppHref } from "@/lib/breeds";
+import { breeds, CONTACT_INFO, getCallHref, getWhatsAppHref } from "@/lib/breeds";
 
 const filters = [
   { label: "All breeds", value: "all" },
@@ -56,6 +56,10 @@ function Index() {
         <nav className="site-nav" aria-label="Main navigation">
           <a href="#puppies">Meet the breeds</a>
           <a href="#choosing">A thoughtful start</a>
+          <a className="nav-phone" href={getCallHref()}>
+            <Phone aria-hidden="true" />
+            <span>{CONTACT_INFO.phoneDisplay}</span>
+          </a>
         </nav>
         <Button asChild className="header-cta">
           <a href="#puppies">Find your puppy <ArrowRight aria-hidden="true" /></a>
@@ -100,7 +104,10 @@ function Index() {
             <p className="eyebrow"><span className="eyebrow-mark">01</span> EXPLORE THE BREEDS</p>
             <h2>Find a friend who<br /><em>fits your life.</em></h2>
           </div>
-          <p className="section-intro">A puppy’s personality is only part of the picture. Tap any breed for its full Delhi NCR guide, or reach out directly by call or WhatsApp.</p>
+          <p className="section-intro">
+            A puppy’s personality is only part of the picture. Tap any breed for its full Delhi NCR guide, or reach out directly at{" "}
+            <a className="inline-phone-link" href={getCallHref()}>{CONTACT_INFO.phoneDisplay}</a>.
+          </p>
         </div>
 
         <div className="breed-tools">
@@ -202,9 +209,15 @@ function Index() {
         <div className="closing-inner">
           <p className="eyebrow">A THOUGHTFUL FIRST STEP</p>
           <h2>Meet your next<br /><em>best friend</em> in Delhi NCR.</h2>
-          <Button asChild size="lg" className="closing-button">
-            <a href="#puppies">Explore the breeds <ArrowRight aria-hidden="true" /></a>
-          </Button>
+          <div className="closing-actions">
+            <Button asChild size="lg" className="closing-button">
+              <a href="#puppies">Explore the breeds <ArrowRight aria-hidden="true" /></a>
+            </Button>
+            <a className="closing-phone-link" href={getCallHref()}>
+              <Phone aria-hidden="true" />
+              <span>{CONTACT_INFO.phoneDisplay}</span>
+            </a>
+          </div>
           <span className="closing-spark" aria-hidden="true">✳</span>
         </div>
       </section>

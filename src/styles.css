@@ -170,6 +170,10 @@
 .site-nav { display: flex; align-items: center; gap: clamp(1.25rem, 3vw, 3.25rem); }
 .site-nav a, .back-to-top { color: var(--color-muted-foreground); font-size: 0.88rem; font-weight: 550; text-decoration: none; transition: color 180ms ease; }
 .site-nav a:hover, .back-to-top:hover { color: var(--color-primary); }
+.nav-phone { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--color-forest) !important; font-weight: 700 !important; white-space: nowrap; }
+.nav-phone svg { width: 0.9rem; height: 0.9rem; color: var(--color-primary); }
+.inline-phone-link { color: var(--color-forest); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.inline-phone-link:hover { color: var(--color-primary); text-decoration: underline; }
 .header-cta { min-height: 2.75rem; border-radius: 999px; padding-inline: 1.3rem; }
 .hero-section { position: relative; display: flex; min-height: clamp(38rem, 68vw, 49rem); align-items: center; overflow: hidden; background: var(--color-forest); color: var(--color-primary-foreground); }
 .hero-photo, .hero-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -286,8 +290,12 @@
 .closing-inner { position: relative; max-width: 70rem; margin: 0 auto; text-align: center; }
 .closing-inner .eyebrow { justify-content: center; color: var(--color-leaf); }
 .closing-inner h2 { font-size: clamp(2.5rem, 5vw, 4.75rem); line-height: 1.1; }
-.closing-button { min-height: 3.15rem; margin-top: 1.7rem; border-radius: 999px; background: var(--color-background); color: var(--color-forest); padding-inline: 1.5rem; }
+.closing-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem; margin-top: 1.7rem; }
+.closing-button { min-height: 3.15rem; border-radius: 999px; background: var(--color-background); color: var(--color-forest); padding-inline: 1.5rem; }
 .closing-button:hover { background: var(--color-secondary); color: var(--color-forest); }
+.closing-phone-link { display: inline-flex; min-height: 3.15rem; align-items: center; gap: 0.5rem; padding: 0 1.4rem; border: 1px solid color-mix(in oklab, var(--color-primary-foreground) 40%, transparent); border-radius: 999px; color: var(--color-primary-foreground); font-size: 0.9rem; font-weight: 700; text-decoration: none; transition: background 150ms ease, transform 150ms ease; }
+.closing-phone-link:hover { background: color-mix(in oklab, var(--color-primary-foreground) 12%, transparent); transform: translateY(-1px); }
+.closing-phone-link svg { width: 0.95rem; height: 0.95rem; color: var(--color-leaf); }
 .closing-spark { position: absolute; top: 0.25rem; right: 5%; color: var(--color-leaf); font-size: 2rem; }
 .site-footer { border-top: 1px solid var(--color-border); padding: 4rem clamp(1.25rem, 6vw, 6.5rem) 2rem; background: var(--color-card); }
 .footer-grid { display: grid; max-width: 80rem; margin: 0 auto; grid-template-columns: 1.4fr 0.85fr 1fr; gap: 2.5rem; }

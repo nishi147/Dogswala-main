@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Check, Heart, MapPin, MessageCircle, Phone, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteFooter } from "@/components/SiteFooter";
-import { breeds, getBreedBySlug, getCallHref, getWhatsAppHref } from "@/lib/breeds";
+import { breeds, CONTACT_INFO, getBreedBySlug, getCallHref, getWhatsAppHref } from "@/lib/breeds";
 
 export const Route = createFileRoute("/breeds/$slug")({
   head: ({ params }) => {
@@ -134,6 +134,7 @@ function BreedDetailPage() {
             <div className="breed-hero-trust">
               <span><ShieldCheck aria-hidden="true" /> Ask for vaccination &amp; health records</span>
               <span><MapPin aria-hidden="true" /> Serving Delhi, Gurugram, Noida, Faridabad &amp; Ghaziabad</span>
+              <span><Phone aria-hidden="true" /> <a className="inline-phone-link" href={getCallHref()}>{CONTACT_INFO.phoneDisplay}</a></span>
             </div>
           </div>
         </div>

@@ -19,9 +19,9 @@ import tibetanMastiffPhoto from "@/assets/puppy-tibetan-mastiff.jpg";
 import toyPoodlePhoto from "@/assets/puppy-toy-poodle.jpg";
 
 export const CONTACT_INFO = {
-  phoneDisplay: "+91 98765 43210",
-  phoneHref: "tel:+919876543210",
-  whatsappNumber: "919876543210",
+  phoneDisplay: "+91 85274 77519",
+  phoneHref: "tel:+918527477519",
+  whatsappNumber: "918527477519",
 };
 
 export function getCallHref(): string {
